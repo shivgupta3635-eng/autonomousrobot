@@ -1,0 +1,22 @@
+
+# ROS 2 generated files
+/build/
+/install/
+/log/
+
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+
+# Nested ROS 2 package generated files
+src/*/build/
+src/*/install/
+src/*/log/
